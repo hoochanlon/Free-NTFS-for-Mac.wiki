@@ -1,3 +1,3 @@
 - [首页](Home)
 - [使用指南](使用指南)
-- [安装教程](Installation)
+- [Ninja 工具集](Ninja-工具集)
