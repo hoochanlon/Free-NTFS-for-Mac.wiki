@@ -1,3 +1,3 @@
 - [首页](Home)
-- [入门指南](Getting-Started)
+- [使用指南](使用指南)
 - [安装教程](Installation)
