@@ -1,4 +1,4 @@
-Welcome to the Free-NTFS-for-Mac wiki!
+Welcome to the Nigate(Free-NTFS-for-Mac) wiki!
 
 
 Nigate: A fully compatible NTFS read-write solution for Mac, optimized for Apple silicon.An open-source NTFS utility for Mac that provides read-write access, mounting, and management for NTFS drives.
