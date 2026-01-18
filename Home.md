@@ -5,6 +5,6 @@ Nigate: A fully compatible NTFS read-write solution for Mac, optimized for Apple
 
 ![](https://raw.githubusercontent.com/hoochanlon/Free-NTFS-for-Mac/refs/heads/main/src/imgs/example/2026-01-05-12.54.22.png)
 
-https://www.star-history.com/#hoochanlon/Free-NTFS-for-Mac&type=date&legend=top-left
+Star History：https://www.star-history.com/#hoochanlon/Free-NTFS-for-Mac&type=date&legend=top-left
 
 [![Star History Chart](https://api.star-history.com/svg?repos=hoochanlon/Free-NTFS-for-Mac&type=date&legend=top-left)](https://www.star-history.com/#hoochanlon/Free-NTFS-for-Mac&type=date&legend=top-left)
